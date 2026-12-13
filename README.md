@@ -12,7 +12,7 @@
 
 ## Download & Install QuietTube (v1.0.0)
 
-1. Go to the **[Latest Release (v1.0.0)](https://github.com/aggarwal-tushar/QuietTube/releases/latest)** and download `QuietTube-v1.0.0.zip`.
+1. Go to the **[Latest Release (v1.0.0)](https://github.com/aggarwal-tushar/QuietTube-Release/releases/latest)** and download `QuietTube-v1.0.0.zip`.
 2. Extract the ZIP file to a permanent folder on your computer.
 3. Open `chrome://extensions` (or `edge://extensions`).
 4. Enable **Developer mode** (top-right toggle).
@@ -37,3 +37,4 @@
 ## Questions, Issues & Feedback
 
 Have a question, bug report, or feature suggestion? **[Submit feedback here](https://forms.gle/5WFNkfeMY64Fzs2g9)**.
+
